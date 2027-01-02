@@ -22,6 +22,7 @@ depends:
 #include "pid.hpp"
 #include "thread.hpp"
 #include "timebase.hpp"
+#include "transform.hpp"
 
 /**
  * @brief 小云台事件，数值同时是 `GetEvent()` 上注册的事件 ID。
